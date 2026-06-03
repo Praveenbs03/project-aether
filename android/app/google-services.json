@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754351793509",
+    "project_id": "project-aether-4bfff",
+    "storage_bucket": "project-aether-4bfff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754351793509:android:cdac12b6240e21c7966d8c",
+        "android_client_info": {
+          "package_name": "com.example.project_aether"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4kPTMJ-20ostCAI8nO12fq4kcH_Clo7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
